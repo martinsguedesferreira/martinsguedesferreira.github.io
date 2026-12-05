@@ -16,6 +16,7 @@
 body{margin:0;background:#F9F6F2}
 a{color:#8A6740}a:hover{color:#1C1C1C}
 img{display:block}
+@media (min-width:900px){.vid{grid-row:span 2;aspect-ratio:auto!important}}
 </style>
 
 </head>
@@ -227,7 +228,10 @@ QUERO TREINAR COM O MARCO
 <span style="font-family: Montserrat, sans-serif; font-size: 12px; font-weight: 500; letter-spacing: 0.22em; color: #D4B48C">NA PRÁTICA</span>
 <h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: clamp(36px, 4.4vw, 52px); line-height: 1.05">Por dentro dos atendimentos</h2>
 </div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(max(150px, calc((100% - 36px) / 4)), 1fr)); gap: 12px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(max(150px, calc((100% - 36px) / 4)), 1fr)); gap: 12px; grid-auto-flow: dense">
+<div class="vid" style="grid-column: span 2; border-radius: 4px; overflow: hidden; background: #111; aspect-ratio: 4 / 5">
+<video src="video-apresentacao.mp4" poster="poster-video.jpg" controls playsinline preload="metadata" style="width: 100%; height: 100%; object-fit: contain; display: block">Seu navegador não toca este vídeo.</video>
+</div>
 <img loading="lazy" src="g4.jpg" alt="Óleos de massagem e pedras na prateleira da sala" style="width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: 50% 50%; border-radius: 4px">
 <img loading="lazy" src="foto-pistola-close1.jpg" alt="Massageador de percussão em uso nas costas" style="width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: 50% 50%; border-radius: 4px">
 <img loading="lazy" src="relaxante.jpg" alt="Marco fazendo massagem nas costas de uma cliente" style="width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: 50% 50%; border-radius: 4px">
